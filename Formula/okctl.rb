@@ -5,13 +5,13 @@
 class Okctl < Formula
   desc "Command-line interface for the Ownkube developer platform"
   homepage "https://github.com/ownkube/ownkube-cli"
-  version "0.6.4"
+  version "0.6.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ownkube/ownkube-cli/releases/download/v0.6.4/ownkube-cli_darwin_amd64.tar.gz"
-      sha256 "5baf7f265f558ee1d8fdfab53d0968fd2ccd13ef2a323555facd50e8b108937c"
+      url "https://github.com/ownkube/ownkube-cli/releases/download/v0.6.5/ownkube-cli_darwin_amd64.tar.gz"
+      sha256 "10088bd0c8875e134ff8bed296de948640e17415dd1aca09e782bbec6aa40586"
 
       define_method(:install) do
         bin.install "okctl"
@@ -19,8 +19,8 @@ class Okctl < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ownkube/ownkube-cli/releases/download/v0.6.4/ownkube-cli_darwin_arm64.tar.gz"
-      sha256 "e542a144fc584f2743919ea8257d5811ecec06ecfee53240b2a9653b9d37ea54"
+      url "https://github.com/ownkube/ownkube-cli/releases/download/v0.6.5/ownkube-cli_darwin_arm64.tar.gz"
+      sha256 "6d0e5cee6c4c43f8b409b5a6c6168e45d8f8e27c1087e7a61717213e0bb1b8c4"
 
       define_method(:install) do
         bin.install "okctl"
@@ -31,16 +31,16 @@ class Okctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ownkube/ownkube-cli/releases/download/v0.6.4/ownkube-cli_linux_amd64.tar.gz"
-      sha256 "843687aaa6d8f40224fc528eb17a3d26694a10a6c9ed3332b3e5c763c29b2f60"
+      url "https://github.com/ownkube/ownkube-cli/releases/download/v0.6.5/ownkube-cli_linux_amd64.tar.gz"
+      sha256 "fc94e39334e499f06efb427132559f00dffbb609a618bdc8db5f88def08ff73b"
       define_method(:install) do
         bin.install "okctl"
         generate_completions_from_executable(bin/"okctl", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ownkube/ownkube-cli/releases/download/v0.6.4/ownkube-cli_linux_arm64.tar.gz"
-      sha256 "cbdccd54a89c681eb92507fe6348de3cbb9b8e9598a2ae2a5de9379be63095b7"
+      url "https://github.com/ownkube/ownkube-cli/releases/download/v0.6.5/ownkube-cli_linux_arm64.tar.gz"
+      sha256 "02d5317ae08555e8854ba5a0fb501a418b498701c681daa809436b414cd346af"
       define_method(:install) do
         bin.install "okctl"
         generate_completions_from_executable(bin/"okctl", "completion")
